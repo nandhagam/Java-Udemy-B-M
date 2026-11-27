@@ -1,6 +1,6 @@
 package org.example;
 
-public class Televion {
+public class Television {
 
     private int channelNo = 0;
     private String make = "LG";
@@ -31,7 +31,7 @@ public class Televion {
     }
 
     public static void main(String[] args) {
-        Televion tele = new Televion();
+        Television tele = new Television();
         tele.setChannelNo(1);
         tele.setMake("LG");
 

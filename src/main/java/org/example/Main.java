@@ -5,7 +5,7 @@ package org.example;
 public class Main {
     public static void main(String[] args) {
 
-        Televion myTv = new Televion();
+        Television myTv = new Television();
         myTv.setChannelNo(4);
         myTv.setMake("Samsung");
 
